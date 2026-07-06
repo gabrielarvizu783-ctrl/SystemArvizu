@@ -34,7 +34,7 @@ Ejecutar:
 ##
 **Gabriel Arvizu**
 
-Proyecto desarrollado como una herramienta de aprendizaje para Linux, Git y el lenguaje Go.
+Proyecto desarrollado como una herramienta de aprendizaje para Linux
 
 
 Compatible con:
@@ -45,5 +45,4 @@ Compatible con:
 ✅ Zorin OS
 ✅ Kali Linux
 ✅ MX Linux
-✅ Fedora (con pequeños cambios)
-✅ Arch Linux (con pequeños cambios)
+
